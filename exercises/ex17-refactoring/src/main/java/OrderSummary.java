@@ -60,8 +60,6 @@ public class OrderSummary {
    * @return the formatted summary, with lines separated by {@code \n}
    */
   public static String summarize(String customer, String[] itemNames, double[] itemPrices) {
-    // TODO (Slide Statements, 13.6): these three declarations are a long way from
-    //      the code that first uses them. Slide each one down to its first use.
     double subtotal = 0.0;
     for (int i = 0; i < itemPrices.length; i++) {
       subtotal += itemPrices[i];
